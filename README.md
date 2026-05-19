@@ -36,3 +36,26 @@ php artisan key:generate
 php artisan migrate
 composer run dev
 ```
+
+## Задаем роль admin через Tinker
+```bash
+php artisan tinker
+```
+
+## Найди пользователя и измени роль
+
+```bash
+$user = App\Models\User::where('email', 'webpolka@gmail.com')->first();
+$user->role = 'admin';
+$user->save();
+```
+
+## Проверь, что роль изменилась:
+```bash
+$user->role;
+```
+
+## Выйди из Tinker
+```bash
+exit
+```

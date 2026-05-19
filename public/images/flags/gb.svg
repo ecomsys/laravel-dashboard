@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 9 6" width="24" height="16">
+  <defs>
+    <clipPath id="uk-clip">
+      <rect width="9" height="6"/>
+    </clipPath>
+  </defs>
+  <rect width="9" height="6" fill="#012169"/>
+  <rect width="9" height="6" fill="url(#UK-flag)" clip-path="url(#uk-clip)"/>
+  <g stroke="#fff" stroke-width="0.75">
+    <line x1="-1.5" y1="3" x2="10.5" y2="3"/>
+    <line x1="4.5" y1="-1.5" x2="4.5" y2="7.5"/>
+  </g>
+  <g stroke="#c8102e" stroke-width="0.5">
+    <line x1="-1.5" y1="3" x2="10.5" y2="3"/>
+    <line x1="4.5" y1="-1.5" x2="4.5" y2="7.5"/>
+  </g>
+  <g stroke="#fff" stroke-width="0.5">
+    <line x1="-1.5" y1="1" x2="10.5" y2="5"/>
+    <line x1="-1.5" y1="5" x2="10.5" y2="1"/>
+  </g>
+  <g stroke="#c8102e" stroke-width="0.3">
+    <line x1="-1.5" y1="1" x2="10.5" y2="5"/>
+    <line x1="-1.5" y1="5" x2="10.5" y2="1"/>
+  </g>
+</svg>
